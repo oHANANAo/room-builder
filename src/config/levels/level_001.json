@@ -1,0 +1,21 @@
+{
+  "levelId": "L001",
+  "levelName": "大堂",
+  "floor": 1,
+  "roomBg": "#FFF8F0",
+  "wallLine": 540,
+  "furniture": [
+    { "id": "L1_F1", "name": "接待台", "color": "#8B6914", "width": 140, "height": 50, "targetPosition": { "x": 240, "y": 460 }, "parentId": null, "shape": "rect" },
+    { "id": "L1_F2", "name": "换鞋凳", "color": "#A0522D", "width": 70, "height": 40, "targetPosition": { "x": 120, "y": 540 }, "parentId": null, "shape": "rect" },
+    { "id": "L1_F3", "name": "落地镜", "color": "#B0C4DE", "width": 50, "height": 80, "targetPosition": { "x": 360, "y": 430 }, "parentId": null, "shape": "rect" },
+    { "id": "L1_F4", "name": "鞋柜", "color": "#CD853F", "width": 90, "height": 45, "targetPosition": { "x": 60, "y": 460 }, "parentId": null, "shape": "rect" },
+    { "id": "L1_F5", "name": "盆栽", "color": "#228B22", "width": 40, "height": 40, "targetPosition": { "x": 400, "y": 540 }, "parentId": null, "shape": "circle" },
+    { "id": "L1_F6", "name": "挂钟", "color": "#DAA520", "width": 35, "height": 35, "targetPosition": { "x": 240, "y": 250 }, "parentId": null, "shape": "circle" }
+  ],
+  "furnitureQueue": ["L1_F3", "L1_F6", "L1_F4", "L1_F2", "L1_F1", "L1_F5"],
+  "cardboardBoxPositions": [
+    { "x": 60, "y": 660 },
+    { "x": 240, "y": 680 },
+    { "x": 420, "y": 660 }
+  ]
+}

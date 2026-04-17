@@ -1,0 +1,29 @@
+{
+  "levelId": "L005",
+  "levelName": "5F Hanna的房间",
+  "floor": 5,
+  "roomBg": "#F5F8FF",
+  "wallLine": 700,
+  "furniture": [
+    { "id": "L5_F1",  "name": "藤编摇椅",    "color": "#A0522D", "width": 70,  "height": 70,  "targetPosition": { "x": 100, "y": 470 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F2",  "name": "小边几",      "color": "#8B6914", "width": 45,  "height": 45,  "targetPosition": { "x": 175, "y": 470 }, "parentId": "L5_F1",  "shape": "rect" },
+    { "id": "L5_F3",  "name": "咖啡杯",      "color": "#FFFFFF", "width": 18,  "height": 18,  "targetPosition": { "x": 175, "y": 448 }, "parentId": "L5_F2",  "shape": "circle" },
+    { "id": "L5_F4",  "name": "花架",        "color": "#228B22", "width": 60,  "height": 50,  "targetPosition": { "x": 360, "y": 400 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F5",  "name": "薰衣草盆栽",  "color": "#9370DB", "width": 30,  "height": 30,  "targetPosition": { "x": 345, "y": 372 }, "parentId": "L5_F4",  "shape": "circle" },
+    { "id": "L5_F6",  "name": "玫瑰盆栽",   "color": "#FF69B4", "width": 30,  "height": 30,  "targetPosition": { "x": 375, "y": 372 }, "parentId": "L5_F4",  "shape": "circle" },
+    { "id": "L5_F7",  "name": "遮阳伞",     "color": "#FF6347", "width": 130, "height": 60,  "targetPosition": { "x": 300, "y": 280 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F8",  "name": "吊挂植物",   "color": "#32CD32", "width": 35,  "height": 35,  "targetPosition": { "x": 60,  "y": 280 }, "parentId": null, "shape": "circle" },
+    { "id": "L5_F9",  "name": "串灯",        "color": "#FFD700", "width": 100, "height": 20,  "targetPosition": { "x": 240, "y": 210 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F10", "name": "户外桌",      "color": "#D2B48C", "width": 80,  "height": 50,  "targetPosition": { "x": 240, "y": 560 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F11", "name": "马克杯",      "color": "#E8D5B7", "width": 18,  "height": 18,  "targetPosition": { "x": 240, "y": 540 }, "parentId": "L5_F10", "shape": "circle" },
+    { "id": "L5_F12", "name": "小径石",      "color": "#A9A9A9", "width": 45,  "height": 20,  "targetPosition": { "x": 400, "y": 560 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F13", "name": "猫咪窝",      "color": "#CD853F", "width": 55,  "height": 45,  "targetPosition": { "x": 400, "y": 480 }, "parentId": null, "shape": "rect" },
+    { "id": "L5_F14", "name": "猫咪",        "color": "#FFA500", "width": 28,  "height": 28,  "targetPosition": { "x": 400, "y": 455 }, "parentId": "L5_F13", "shape": "circle" }
+  ],
+  "furnitureQueue": ["L5_F7", "L5_F8", "L5_F9", "L5_F1", "L5_F4", "L5_F5", "L5_F6", "L5_F2", "L5_F3", "L5_F10", "L5_F11", "L5_F12", "L5_F13", "L5_F14"],
+  "cardboardBoxPositions": [
+    { "x": 60,  "y": 740 },
+    { "x": 240, "y": 760 },
+    { "x": 420, "y": 740 }
+  ]
+}

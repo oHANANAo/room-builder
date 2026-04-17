@@ -1,0 +1,22 @@
+{
+  "levelId": "L002",
+  "levelName": "2F 客厅",
+  "floor": 2,
+  "roomBg": "#FFF0E8",
+  "wallLine": 540,
+  "furniture": [
+    { "id": "L2_F1", "name": "沙发", "color": "#4169E1", "width": 150, "height": 70, "targetPosition": { "x": 240, "y": 480 }, "parentId": null, "shape": "rect" },
+    { "id": "L2_F2", "name": "茶几", "color": "#CD853F", "width": 90, "height": 50, "targetPosition": { "x": 245, "y": 420 }, "parentId": null, "shape": "rect" },
+    { "id": "L2_F3", "name": "地毯", "color": "#DC143C", "width": 160, "height": 80, "targetPosition": { "x": 240, "y": 520 }, "parentId": null, "shape": "rect" },
+    { "id": "L2_F4", "name": "电视柜", "color": "#8B4513", "width": 130, "height": 45, "targetPosition": { "x": 240, "y": 280 }, "parentId": null, "shape": "rect" },
+    { "id": "L2_F5", "name": "落地灯", "color": "#FFD700", "width": 30, "height": 30, "targetPosition": { "x": 80, "y": 440 }, "parentId": null, "shape": "circle" },
+    { "id": "L2_F6", "name": "挂画", "color": "#DAA520", "width": 70, "height": 50, "targetPosition": { "x": 240, "y": 180 }, "parentId": null, "shape": "rect" },
+    { "id": "L2_F7", "name": "边几", "color": "#A0522D", "width": 50, "height": 50, "targetPosition": { "x": 390, "y": 460 }, "parentId": null, "shape": "rect" }
+  ],
+  "furnitureQueue": ["L2_F4", "L2_F1", "L2_F3", "L2_F2", "L2_F5", "L2_F7", "L2_F6"],
+  "cardboardBoxPositions": [
+    { "x": 60, "y": 660 },
+    { "x": 240, "y": 680 },
+    { "x": 420, "y": 660 }
+  ]
+}

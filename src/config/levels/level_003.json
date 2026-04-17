@@ -1,0 +1,26 @@
+{
+  "levelId": "L003",
+  "levelName": "3F 蹦蹦的房间",
+  "floor": 3,
+  "roomBg": "#F0FFF0",
+  "wallLine": 540,
+  "furniture": [
+    { "id": "L3_F1", "name": "蹦床",     "color": "#FF6347", "width": 120, "height": 50, "targetPosition": { "x": 240, "y": 460 }, "parentId": null, "shape": "rect" },
+    { "id": "L3_F2", "name": "小书桌",   "color": "#A0522D", "width": 90,  "height": 50, "targetPosition": { "x": 80,  "y": 340 }, "parentId": null, "shape": "rect" },
+    { "id": "L3_F3", "name": "台灯",     "color": "#FFD700", "width": 25,  "height": 25, "targetPosition": { "x": 135, "y": 315 }, "parentId": "L3_F2", "shape": "circle" },
+    { "id": "L3_F4", "name": "书本A",    "color": "#4169E1", "width": 20,  "height": 25, "targetPosition": { "x": 50,  "y": 315 }, "parentId": "L3_F2", "shape": "rect" },
+    { "id": "L3_F5", "name": "书本B",    "color": "#DC143C", "width": 20,  "height": 25, "targetPosition": { "x": 74,  "y": 315 }, "parentId": "L3_F2", "shape": "rect" },
+    { "id": "L3_F6", "name": "玩偶架",   "color": "#8B4513", "width": 55,  "height": 55, "targetPosition": { "x": 380, "y": 290 }, "parentId": null, "shape": "rect" },
+    { "id": "L3_F7", "name": "玩偶A",    "color": "#FF69B4", "width": 22,  "height": 22, "targetPosition": { "x": 368, "y": 262 }, "parentId": "L3_F6", "shape": "circle" },
+    { "id": "L3_F8", "name": "玩偶B",    "color": "#FFD700", "width": 22,  "height": 22, "targetPosition": { "x": 393, "y": 262 }, "parentId": "L3_F6", "shape": "circle" },
+    { "id": "L3_F9", "name": "地毯",     "color": "#32CD32", "width": 100, "height": 70, "targetPosition": { "x": 240, "y": 540 }, "parentId": null, "shape": "rect" },
+    { "id": "L3_F10","name": "小衣柜",   "color": "#CD853F", "width": 80,  "height": 45, "targetPosition": { "x": 420, "y": 300 }, "parentId": null, "shape": "rect" },
+    { "id": "L3_F11","name": "贴纸墙",    "color": "#FFB6C1", "width": 60,  "height": 40, "targetPosition": { "x": 240, "y": 190 }, "parentId": null, "shape": "rect" }
+  ],
+  "furnitureQueue": ["L3_F9", "L3_F1", "L3_F6", "L3_F7", "L3_F8", "L3_F10", "L3_F2", "L3_F3", "L3_F4", "L3_F5", "L3_F11"],
+  "cardboardBoxPositions": [
+    { "x": 60,  "y": 660 },
+    { "x": 240, "y": 680 },
+    { "x": 420, "y": 660 }
+  ]
+}

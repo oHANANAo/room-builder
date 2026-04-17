@@ -1,0 +1,11 @@
+{
+  "name": "room-builder-game",
+  "version": "0.1.0",
+  "description": "休闲益智游戏 - 家具布置关卡",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  }
+}
